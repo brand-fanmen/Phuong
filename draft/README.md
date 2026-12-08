@@ -28,3 +28,15 @@ Người dùng muốn làm từng phần một. Trạng thái từng file:
 3. Thông điệp và Tagline
 4. Định hướng hình ảnh
 5. Tổng hợp thành `BRAND-GUIDELINE.md`
+
+### Luận điểm bảo vệ Brand Guideline của Phương (`2026-12-08_luan-diem-bao-ve-brand-guideline/`)
+Phục vụ buổi pitching nội bộ trước sếp, bảo vệ bản Canva "Phương - Brand guideline".
+
+| File | Nội dung | Trạng thái |
+|---|---|---|
+| `00-plan.md` | Plan | ✅ Đã duyệt |
+| `00-dau-vao.md` | Số liệu nội bộ, tóm tắt deck của Phương và deck "độc lạ" | Tài liệu đầu vào |
+| `01-nghien-cuu.md` | Bằng chứng thị trường | ⏳ Đang làm |
+| `02-luan-diem.md` | Bộ luận điểm | Chưa làm |
+| `03-script-qa.md` | Script nói và Q&A | Chưa làm |
+| `TONG-HOP.md` | Bản tổng hợp 1 trang | Chưa làm |
