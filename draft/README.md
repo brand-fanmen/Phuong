@@ -36,7 +36,7 @@ Phục vụ buổi pitching nội bộ trước sếp, bảo vệ bản Canva "P
 |---|---|---|
 | `00-plan.md` | Plan | ✅ Đã duyệt |
 | `00-dau-vao.md` | Số liệu nội bộ, tóm tắt deck của Phương và deck "độc lạ" | Tài liệu đầu vào |
-| `01-nghien-cuu.md` | Bằng chứng thị trường | ⏳ Đang làm |
-| `02-luan-diem.md` | Bộ luận điểm | Chưa làm |
-| `03-script-qa.md` | Script nói và Q&A | Chưa làm |
-| `TONG-HOP.md` | Bản tổng hợp 1 trang | Chưa làm |
+| `01-nghien-cuu.md` | Bằng chứng thị trường | Hoàn thành |
+| `02-luan-diem.md` | Bộ luận điểm | Hoàn thành |
+| `03-script-qa.md` | Script nói và Q&A | Hoàn thành |
+| `TONG-HOP.md` | Bản tổng hợp 1 trang | ⏳ Chờ người dùng duyệt |
