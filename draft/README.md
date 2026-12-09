@@ -39,4 +39,6 @@ Phục vụ buổi pitching nội bộ trước sếp, bảo vệ bản Canva "P
 | `01-nghien-cuu.md` | Bằng chứng thị trường | Hoàn thành |
 | `02-luan-diem.md` | Bộ luận điểm | Hoàn thành |
 | `03-script-qa.md` | Script nói và Q&A | Hoàn thành |
-| `TONG-HOP.md` | Bản tổng hợp 1 trang | ⏳ Chờ người dùng duyệt |
+| `01b-nghien-cuu-than-thien.md` | Nghiên cứu: vì sao hình tượng thân thiện thắng | Hoàn thành |
+| `02b-luan-diem-than-thien.md` | Bộ luận điểm v2 "đánh thẳng" | ⏳ Chờ người dùng duyệt |
+| `TONG-HOP.md` | Bản tổng hợp 1 trang (theo bộ luận điểm v1) | 🔁 Sẽ cập nhật sau khi v2 được duyệt |
