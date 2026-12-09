@@ -33,7 +33,7 @@
 
 ---
 
-## 2. Bộ 24 câu hỏi hội đồng và cách trả lời
+## 2. Bộ 28 câu hỏi hội đồng và cách trả lời
 
 Mỗi câu có 4 phần:
 - **Gợi ý trả lời:** cách trả lời nên dùng.
@@ -263,7 +263,7 @@ Mỗi câu có 4 phần:
 | `00-plan.md` | Plan đã duyệt |
 | `02-chien-luoc.md` | Phản biện chi tiết phần chiến lược (p.1–11): điểm từng phần, bản viết lại insight, RTB, positioning statement, bảng kiểm tra nhất quán, ghi chú pháp lý |
 | `03-content.md` | Phản biện phần thể hiện (p.11–18): tone of voice, màu, visual social, packaging, concept 2, danh sách 16 trang nên thêm, mẫu bảng Nói/Không nói, hook và caption để chèn vào deck |
-| `TONG-HOP.md` | File này: kết luận, 24 câu hỏi bảo vệ, ưu thế, danh sách sửa |
+| `TONG-HOP.md` | File này: kết luận, 28 câu hỏi bảo vệ, ưu thế, danh sách sửa |
 
 ## 6. Việc bạn cần quyết định
 1. **Chốt concept màu** và **tagline chủ**. Phòng có thể so sánh sâu hơn nếu bạn cần.
