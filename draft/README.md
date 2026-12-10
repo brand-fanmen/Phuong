@@ -40,5 +40,6 @@ Phục vụ buổi pitching nội bộ trước sếp, bảo vệ bản Canva "P
 | `02-luan-diem.md` | Bộ luận điểm | Hoàn thành |
 | `03-script-qa.md` | Script nói và Q&A | Hoàn thành |
 | `01b-nghien-cuu-than-thien.md` | Nghiên cứu: vì sao hình tượng thân thiện thắng | Hoàn thành |
-| `02b-luan-diem-than-thien.md` | Bộ luận điểm v2 "đánh thẳng" | ⏳ Chờ người dùng duyệt |
+| `02b-luan-diem-than-thien.md` | Bộ luận điểm v2 "đánh thẳng" | Bản đầy đủ (dùng tham khảo) |
+| `04-ban-slide.md` | Bản slide rút gọn 12 slide (ý chính + dẫn chứng), có bản Canva tương ứng | ⏳ Chờ người dùng duyệt |
 | `TONG-HOP.md` | Bản tổng hợp 1 trang (theo bộ luận điểm v1) | 🔁 Sẽ cập nhật sau khi v2 được duyệt |
