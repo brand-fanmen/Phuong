@@ -1,6 +1,6 @@
 # TỔNG HỢP — Ngành mỹ phẩm nữ tại Việt Nam & khoảng trống cho cushion + son
 
-> Brand mỹ phẩm nữ mới (không phải Fanmen) · Trưởng phòng tổng hợp · 21/12/2026 · Trạng thái: ⏳ chờ duyệt
+> Brand mỹ phẩm nữ mới (không phải Fanmen) · Trưởng phòng tổng hợp · 21/12/2026 · Trạng thái: ✅ Đã duyệt 21/12/2026
 > Số có ⚠️ = chỉ đọc được qua trích đoạn tìm kiếm, cần kiểm lại bản gốc trước khi dùng ra ngoài.
 
 ## 1. Kết luận chính
