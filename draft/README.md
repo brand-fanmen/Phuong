@@ -44,3 +44,14 @@ Phục vụ buổi pitching nội bộ trước sếp, bảo vệ bản Canva "P
 | `05-9-bang-chung.md` | Deck 9 bằng chứng vì sao hình tượng thân thiện thắng, kèm kết luận và hướng đi. Canva: https://canva.link/lt1j8bwpsk9t0gi | ⏳ Chờ người dùng duyệt |
 | `04-ban-slide.md` | Bản slide rút gọn 12 slide (bản trước, đã được thay bằng 05) | ⏳ Chờ người dùng duyệt |
 | `TONG-HOP.md` | Bản tổng hợp 1 trang (theo bộ luận điểm v1) | 🔁 Sẽ cập nhật sau khi v2 được duyệt |
+
+### Nghiên cứu ngành mỹ phẩm nữ — brand mới (`2026-12-21_nghien-cuu-my-pham-nu/`)
+Brand mỹ phẩm nữ mới (cushion + son), **không phải Fanmen**.
+
+| File | Nội dung | Trạng thái |
+|---|---|---|
+| `00-plan.md` | Plan | ✅ Đã duyệt |
+| `01a-thi-truong-canh-tranh.md` | Thị trường và bản đồ cạnh tranh | Hoàn thành |
+| `01b-hanh-vi-xu-huong.md` | Hành vi tiêu dùng, nỗi đau, xu hướng châu Á | Hoàn thành |
+| `02-khoang-trong-canh-tranh.md` | Bản đồ định vị, khoảng trống, giá son | Hoàn thành |
+| `TONG-HOP.md` | Bản tổng hợp 1 trang | ⏳ Chờ người dùng duyệt |
