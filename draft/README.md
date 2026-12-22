@@ -46,5 +46,16 @@ Phục vụ buổi pitching nội bộ trước sếp, bảo vệ bản Canva "P
 | `TONG-HOP.md` | Bản tổng hợp 1 trang (theo bộ luận điểm v1) | 🔁 Sẽ cập nhật sau khi v2 được duyệt |
 
 
+### Đánh giá lại khoảng trống & định vị Caramelé (`2026-12-22_danh-gia-khoang-trong-caramele/`)
+Brand mỹ phẩm nữ mới Caramelé (son 2 đầu + cushion), **không phải Fanmen**.
+
+| File | Nội dung | Trạng thái |
+|---|---|---|
+| `00-plan.md` | Plan | ✅ Đã duyệt |
+| `00-dau-vao-rnd.md` | Trích Canva RnD | Tài liệu đầu vào |
+| `01-tham-dinh-khoang-trong.md` | Brand Việt thắng nhờ đâu + thẩm định 6 khoảng trống | Hoàn thành |
+| `02-dinh-vi-de-xuat.md` | Điểm chưa chắc trong định vị Canva, 3 hướng, khuyến nghị "Bóng caramel" | Hoàn thành |
+| `TONG-HOP.md` + Canva https://canva.link/86c2d9rw1g794i5 | Tổng hợp + deck 10 slide | ⏳ Chờ người dùng duyệt |
+
 ## Đã chuyển sang `output/`
 - `2026-12-21_nghien-cuu-my-pham-nu/`: nghiên cứu ngành mỹ phẩm nữ (brand mới). Người dùng duyệt hướng "đúng tông da Việt" ngày 21/12/2026.
