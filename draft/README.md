@@ -57,5 +57,14 @@ Brand mỹ phẩm nữ mới Caramelé (son 2 đầu + cushion), **không phải
 | `02-dinh-vi-de-xuat.md` | Điểm chưa chắc trong định vị Canva, 3 hướng, khuyến nghị "Bóng caramel" | Hoàn thành |
 | `TONG-HOP.md` + Canva https://canva.link/86c2d9rw1g794i5 | Tổng hợp + deck 10 slide | ⏳ Chờ người dùng duyệt |
 
+### Ý tưởng truyền thông Caramelé (`2026-12-24_y-tuong-truyen-thong-caramele/`)
+| File | Nội dung | Trạng thái |
+|---|---|---|
+| `00-plan.md` | Plan | ✅ Đã duyệt |
+| `01-cam-hung-case.md` | 10 case, 7 insight, 6 tài sản | Hoàn thành |
+| `02a-y-tuong-tho.md` | 10 ý tưởng thô | Hoàn thành |
+| `02-y-tuong.md` | 8 ý tưởng đã lọc, chấm điểm, chuỗi ra mắt | Hoàn thành |
+| `TONG-HOP.md` + Canva https://canva.link/f0ljglhqg7utzoo | Tổng hợp + deck 14 slide | ⏳ Chờ người dùng duyệt |
+
 ## Đã chuyển sang `output/`
 - `2026-12-21_nghien-cuu-my-pham-nu/`: nghiên cứu ngành mỹ phẩm nữ (brand mới). Người dùng duyệt hướng "đúng tông da Việt" ngày 21/12/2026.
