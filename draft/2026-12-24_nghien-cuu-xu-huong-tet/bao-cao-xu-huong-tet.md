@@ -4,6 +4,17 @@
 > Tết Đinh Mùi 2027: 06/02/2027 (sớm hơn Tết 2026 11 ngày).
 > ⚠️ **Lưu ý nguồn:** Môi trường làm việc không mở được trực tiếp Kantar/Worldpanel, NielsenIQ, Brands Vietnam, Advertising Vietnam, YouNet insights, coca-cola.com → **hầu hết số liệu lấy từ trích đoạn kết quả tìm kiếm, đánh ⚠️**, cần mở bài gốc đối chiếu trước khi dùng chính thức. Link nguồn ở cuối từng phần.
 
+> ✅ **Cập nhật 24/12/2026 — đã đối chiếu bản gốc** (mạng phiên đã mở; Brands Vietnam & Advertising Vietnam vẫn tự chặn truy cập tự động nên chưa đối chiếu được):
+> | Số liệu | Kết quả | Nguồn gốc |
+> |---|---|---|
+> | Hào hứng Tết 2027: 62% (từ 74%); "Is this worth the money?"; Reunion 66%, Reflect 46%, Recharge 43% | ✅ Khớp | [NielsenIQ, 11/2026](https://nielseniq.com/global/en/insights/report/2026/vietnam-tet-holiday-2027-the-hidden-shift-behind-vietnams-biggest-selling-season/) |
+> | Tết 2026: 151 chiến dịch (+14,39%), 150 thương hiệu; thảo luận 9,36 triệu (−8,90%) | ✅ Khớp | [YouNet Media – Toàn cảnh Tết 2026](https://younetmedia.com/toan-canh-chien-dich-tet-2026/) |
+> | New Beginning: 42 chiến dịch (+45%), "hơn 3,5 triệu thảo luận" (tổng) và 459.931 thảo luận từ người dùng chất lượng — **2 chỉ số khác nhau, không mâu thuẫn**; Homing 48 chiến dịch (+20%), lớn nhất | ✅ Khớp | [YouNet – Winning Tết 2027](https://younetmedia.com/ra-mat-bao-cao-winning-tet-2027/), [Thông điệp Tết 2026](https://younetmedia.com/thong-diep-tet-2026/) |
+> | Metric: Tết 2027 >148.000 tỷ trên Shopee + TikTok Shop (+26%); TikTok Shop >51% doanh số Tết 2026 | ✅ Khớp | [Người Quan Sát, 08/12/2026](https://nguoiquansat.vn/metric-du-bao-nguoi-viet-chi-hon-148-000-ty-dong-sam-tet-2027-tren-shopee-va-tiktok-shop-332350.html) |
+> | Metric: Tết 2026 đạt 67.700 tỷ trên 2 sàn | ✅ Khớp | [Doanh nhân – Pháp luật](https://doanhnhan.baophapluat.vn/sam-tet-binh-ngo-2026-nguoi-viet-chi-67-700-ty-dong-tren-san-tmdt-hang-hoa-linh-vat-ngua-chay-hang.html) |
+> | 74% người dùng TikTok Shop khám phá sản phẩm qua For You (Cimigo) | ✅ Khớp | [VIR](https://vir.com.vn/tet-2026-points-to-more-value-driven-consumption-145796.html) |
+> Các số còn lại (YMI ranking, Kantar, view MV, campaign cụ thể) vẫn giữ ⚠️.
+
 ## Mục lục
 1. Kết luận chung
 2. Phần 1 — Xu hướng Tết: chủ đề, từ khóa, tiêu dùng, dự báo 2027
