@@ -66,5 +66,10 @@ Brand mỹ phẩm nữ mới Caramelé (son 2 đầu + cushion), **không phải
 | `02-y-tuong.md` | 8 ý tưởng đã lọc, chấm điểm, chuỗi ra mắt | Hoàn thành |
 | `TONG-HOP.md` + Canva https://canva.link/f0ljglhqg7utzoo | Tổng hợp + deck 14 slide | ⏳ Chờ người dùng duyệt |
 
+### Nghiên cứu xu hướng Tết cho Fanmen (`2026-12-24_nghien-cuu-xu-huong-tet/`)
+| File | Nội dung | Trạng thái |
+|---|---|---|
+| `bao-cao-xu-huong-tet.md` | 1 file duy nhất: xu hướng Tết 2025–2026, dự báo 2027, 10 campaign FMCG, hàm ý content Tết Fanmen | ⏳ Chờ người dùng duyệt |
+
 ## Đã chuyển sang `output/`
 - `2026-12-21_nghien-cuu-my-pham-nu/`: nghiên cứu ngành mỹ phẩm nữ (brand mới). Người dùng duyệt hướng "đúng tông da Việt" ngày 21/12/2026.
